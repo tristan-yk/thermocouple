@@ -1,0 +1,35 @@
+# MATLAB autosave / backup
+*.asv
+*.autosave
+*.m~ 
+*.slx.autosave
+
+# Simulink cache and build folders
+slprj/
+simulink_cache/
+codegen/
+
+# Simulink generated code
+*_ert_rtw/
+*_grt_rtw/
+*_rtw/
+*_sfprj/
+
+# Simulink simulation artifacts
+*.slxc
+*.slxp
+*.mex*
+*.p
+
+# Stateflow build artifacts
+sccprj/
+
+# Simulink Test artifacts
+*.mldatx
+
+# MATLAB project metadata (optional)
+*.prj.bak
+
+# OS junk
+.DS_Store
+Thumbs.db
